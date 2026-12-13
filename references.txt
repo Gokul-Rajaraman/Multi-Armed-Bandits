@@ -1,0 +1,5 @@
+1) https://en.wikipedia.org/wiki/Poisson_distribution
+2) James H Albert. “Simultaneous estimation of Poisson means”. In: Journal of Multivariate Analysis
+3) Bradley Efron and Carl Morris. “Stein’s Estimation Rule and Its Competitors–An Empirical Bayes Approach”. In: Journal of the American Statistical Association
+4) url: https://en.wikipedia.org/wiki/Newton%27s_method
+5) GitHub CoPilot's autocomplete feature was used in completion of some lines of code in helper functions in task 3 though no LLM was prompted to generate code for the same. Specifically, it helped avoid edgecases (division by zero, log(0) etc) in KL divergence and it's derivative, and in the bonus question, to align my implementation of KL UCB batched pulls in the worst case scenario (is_safe_worst function) with the original implementation (self.t instead of self.total_counts, self.successes[arm] etc). The ideas were of my own and the design of the algorithm was of my own.
